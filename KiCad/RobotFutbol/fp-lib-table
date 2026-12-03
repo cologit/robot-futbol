@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "RobotFutbol") (type "KiCad") (uri "${KIPRJMOD}/RobotFutbol.pretty") (options "") (descr "Footprints propios"))
+  (lib (name "Espressif") (type "KiCad") (uri "D:/Programas/librerias KiCad/Espressif-KiCad-Libraries/footprints/Espressif.pretty") (options "") (descr "Espressif"))
+  (lib (name "mi biblioteca") (type "KiCad") (uri "D:/Programas/librerias KiCad/mi biblioteca.pretty") (options "") (descr "Biblioteca propia"))
+)

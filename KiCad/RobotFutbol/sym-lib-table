@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "RobotFutbol") (type "KiCad") (uri "${KIPRJMOD}/RobotFutbol.kicad_sym") (options "") (descr "Simbolos propios"))
+  (lib (name "Espressif") (type "KiCad") (uri "D:/Programas/librerias KiCad/Espressif-KiCad-Libraries/symbols/Espressif.kicad_sym") (options "") (descr "Espressif"))
+)

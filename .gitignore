@@ -1,0 +1,12 @@
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.round-tracks-config
+erc.json
+erc.rpt
+_autosave-*
+*.bak
+__pycache__/
+Herramientas/QR_UTN/qr_utn_config.json
+Herramientas/QR_UTN/dist/
+Herramientas/QR_UTN/build/
